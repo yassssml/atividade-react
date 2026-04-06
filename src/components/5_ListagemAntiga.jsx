@@ -1,4 +1,3 @@
-import React from 'react';
 
 export default function ListagemAntiga() {
     const itens = ['Espada', 'Escudo', 'Poção'];
